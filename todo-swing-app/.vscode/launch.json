@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run ToDo App",
+            "request": "launch",
+            "mainClass": "com.todoapp.Main",
+            "projectName": "todo-swing-app"
+        }
+    ]
+}
